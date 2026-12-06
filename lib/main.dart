@@ -283,7 +283,7 @@ class ReaderPage extends StatelessWidget {
         ],
       ),
       body: PdfViewer.file(
-        File(book.path),
+        book.path,
         initialPageNumber: book.lastPage,
         params: PdfViewerParams(
           onPageChanged: (page) {
